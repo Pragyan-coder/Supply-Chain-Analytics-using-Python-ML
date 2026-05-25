@@ -26,7 +26,7 @@ As an Analyst, I am tasked with analyzing & optimizing the company’s customer 
 -	Identify the primary operations issue leading to late deliveries 
 -	Built predictive models to flag high-risk orders before they are shipped
 
-<img width="1600" height="900" alt="1" src="https://github.com/user-attachments/assets/b6fab9ba-cef5-42bd-87c8-b7248620fbb6" />
+<img width="1600" height="867" alt="1" src="https://github.com/user-attachments/assets/4608ace3-ab50-4ec9-8e42-60bc341bf0fa" />
 
 ### ➡️The Approach:
 
